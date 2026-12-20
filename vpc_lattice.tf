@@ -76,7 +76,7 @@ data "aws_iam_policy_document" "demo_service_network_auth" {
 
 data "aws_iam_policy_document" "random_service_auth" {
 
-    # Allow all requests from trusted client VPC
+  # Allow all requests from trusted client VPC
   statement {
     sid    = "AllowTrustedVPC"
     effect = "Allow"
